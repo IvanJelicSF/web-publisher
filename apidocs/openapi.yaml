@@ -7,10 +7,16 @@ paths:
     $ref: 'paths/api@{version}@content@articles@{id}@related@.yaml'
   '/api/{version}/content/articles/{id}':
     $ref: 'paths/api@{version}@content@articles@{id}.yaml'
+  '/api/{version}/content/article/search-code':
+    $ref: 'paths/api@{version}@content@article@search-code.yaml'
+  '/api/{version}/authors/':
+    $ref: 'paths/api@{version}@authors@.yaml'
   '/api/{version}/authors/{id}':
     $ref: 'paths/api@{version}@authors@{id}.yaml'
   '/api/{version}/content/push':
     $ref: 'paths/api@{version}@content@push.yaml'
+  '/api/{version}/content/push-with-options':
+    $ref: 'paths/api@{version}@content@push-with-options.yaml'
   '/api/{version}/assets/push':
     $ref: 'paths/api@{version}@assets@push.yaml'
   '/api/{version}/assets/{action}/{mediaId}.{extension}':
@@ -115,6 +121,8 @@ paths:
     $ref: 'paths/api@{version}@content@slideshows@{articleId}@{id}.yaml'
   '/api/{version}/content/slideshows/{articleId}/{id}/items/':
     $ref: 'paths/api@{version}@content@slideshows@{articleId}@{id}@items@.yaml'
+  '/api/{version}/search/articles/':
+    $ref: 'paths/api@{version}@search@articles@.yaml'
   '/api/{version}/subscriptions/{userId}':
     $ref: 'paths/api@{version}@subscriptions@{userId}.yaml'
   '/api/{version}/tenants/':
@@ -129,6 +137,8 @@ paths:
     $ref: 'paths/api@{version}@webhooks@.yaml'
   '/api/{version}/webhooks/{id}':
     $ref: 'paths/api@{version}@webhooks@{id}.yaml'
+  '/api/{version}/users/profiles/':
+    $ref: 'paths/api@{version}@users@profiles@.yaml'
   '/api/{version}/users/profile/{id}':
     $ref: 'paths/api@{version}@users@profile@{id}.yaml'
   '/api/{version}/users/register/':

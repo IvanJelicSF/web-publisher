@@ -1,12 +1,6 @@
-required:
-  - tenants
+type: object
 properties:
   tenants:
+    type: array
     items:
       type: string
-      enum:
-        - {}
-        - {}
-        - {}
-    type: array
-type: object

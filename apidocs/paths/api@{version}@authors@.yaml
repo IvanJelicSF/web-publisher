@@ -1,0 +1,39 @@
+get:
+  summary: Search authors
+  parameters:
+    - name: version
+      in: path
+      required: true
+      schema:
+        type: string
+    - name: term
+      in: query
+      required: false
+      schema:
+        type: string
+    - name: sorting
+      in: query
+      required: false
+      schema:
+        type: string
+    - name: limit
+      in: query
+      required: false
+      schema:
+        type: integer
+    - name: page
+      in: query
+      required: false
+      schema:
+        type: integer
+  responses:
+    '200':
+      description: Returned on success.
+      content:
+        '*/*':
+          schema:
+            items:
+              $ref: ../components/schemas/ArticleAuthor.yaml
+            type: array
+  tags:
+    - authors

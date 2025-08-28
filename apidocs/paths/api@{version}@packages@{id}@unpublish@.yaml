@@ -1,5 +1,5 @@
 post:
-  summary: Un-publishes package from many tenants
+  summary: Unpublishes package from many tenants
   parameters:
     - name: version
       in: path
@@ -13,10 +13,7 @@ post:
         type: string
         pattern: \d+
   requestBody:
-    content:
-      application/json:
-        schema:
-          $ref: ../components/schemas/UnpublishFromTenantsType.yaml
+    $ref: ../components/requestBodies/UnpublishFromTenantsType.yaml
   responses:
     '200':
       description: Returned on success.

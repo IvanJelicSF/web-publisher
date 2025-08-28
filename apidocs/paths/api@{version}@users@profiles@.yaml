@@ -1,0 +1,29 @@
+get:
+  summary: List user profiles
+  parameters:
+    - name: version
+      in: path
+      required: true
+      schema:
+        type: string
+    - name: limit
+      in: query
+      required: false
+      schema:
+        type: integer
+    - name: page
+      in: query
+      required: false
+      schema:
+        type: integer
+  responses:
+    '200':
+      description: Returned on success.
+      content:
+        '*/*':
+          schema:
+            items:
+              $ref: ../components/schemas/User.yaml
+            type: array
+  tags:
+    - user

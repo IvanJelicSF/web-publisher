@@ -15,9 +15,14 @@ post:
     '201':
       description: Returned on success.
       content:
-        '*/*':
+        application/json:
           schema:
-            $ref: ../components/schemas/User.yaml
+            type: object
+            properties:
+              message:
+                type: string
+              url:
+                type: string
     '400':
       description: Returned on failure.
     '409':
